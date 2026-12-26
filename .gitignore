@@ -1,0 +1,4 @@
+# Temporary local previews
+*-preview.png
+__pycache__/
+.DS_Store
