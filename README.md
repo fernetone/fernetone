@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fernetone/fernetone/main/assets/header-dark.svg">
-  <img src="https://raw.githubusercontent.com/fernetone/fernetone/main/assets/header-light.svg" alt="Fernanda Barros — Analista de Automações. Python, SQL e APIs REST. Processos, dados e sistemas com tecnologia e estratégia." width="100%">
+  <img src="https://raw.githubusercontent.com/fernetone/fernetone/main/assets/header-light.svg" alt="Fernanda Barros. Python, SQL e APIs REST. Processos, dados e sistemas com tecnologia e estratégia." width="100%">
 </picture>
 
 <p align="center">
