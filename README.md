@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://fernandabarros.tech/"><img src="https://raw.githubusercontent.com/fernetone/fernetone/main/assets/button-site.svg" alt="Visitar o site profissional" width="224" height="44"></a>
-  <a href="#projetos-em-destaque"><img src="https://raw.githubusercontent.com/fernetone/fernetone/main/assets/button-projects.svg" alt="Ver projetos em destaque" width="160" height="44"></a>
+  <a href="#user-content-projetos-em-destaque"><img src="https://raw.githubusercontent.com/fernetone/fernetone/main/assets/button-projects.svg" alt="Ver projetos em destaque" width="160" height="44"></a>
   <a href="https://fernandabarros.tech/#contato"><img src="https://raw.githubusercontent.com/fernetone/fernetone/main/assets/button-contact.svg" alt="Entrar em contato pelo site profissional" width="152" height="44"></a>
 </p>
 
