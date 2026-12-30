@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fernetone/fernetone/main/assets/header-dark.svg">
-  <img src="https://raw.githubusercontent.com/fernetone/fernetone/main/assets/header-light.svg" alt="Fernanda Barros. Python, SQL e APIs REST. Processos, dados e sistemas com tecnologia e estratégia." width="100%">
+  <img src="https://raw.githubusercontent.com/fernetone/fernetone/main/assets/header-light.svg" alt="Fernanda Barros. Automation Analyst (RPA) | Python, Java &amp; SQL | REST APIs &amp; Systems Integration | ETL, OCR &amp; RAG." width="100%">
 </picture>
 
 <p align="center">
@@ -11,11 +11,13 @@
 
 ## Sobre
 
+**Automation Analyst (RPA) | Python, Java & SQL | REST APIs & Systems Integration | ETL, OCR & RAG**
+
 Automação de processos, integração de sistemas e desenvolvimento web. Projetos que conectam código, dados e uma apresentação visual consistente.
 
 Formação em **Jornalismo**, graduação em **Gestão de Sistemas da Informação em andamento** e atuação com tecnologia e identidade visual. A experiência apresentada aqui reúne soluções para processamento de documentos, organização de dados, integrações e interfaces.
 
-**Curitiba, PR · Brasil** &nbsp; / &nbsp; **Python · SQL · APIs REST · ETL · OCR**
+**Curitiba, PR · Brasil** &nbsp; / &nbsp; **Python · Java · SQL · RPA · APIs REST · ETL · OCR · RAG**
 
 ## O que desenvolvo
 
@@ -101,8 +103,8 @@ Nos dois sites, a concepção e a implementação são de minha autoria, com apo
 
 | Área | Recursos utilizados nos projetos |
 | --- | --- |
-| Automação e dados | Python, SQL, ETL e OCR |
-| Backend e integrações | APIs REST, Node.js, Python e PostgreSQL |
+| Automação e dados | Python, SQL, RPA, ETL, OCR e RAG |
+| Backend e integrações | Java, APIs REST, Node.js, Python e PostgreSQL |
 | Interfaces | HTML, CSS, JavaScript, TypeScript e React |
 | Ambiente e entrega | Docker, GitHub Actions, AWS e LocalStack |
 | Presença digital | SEO técnico, analytics com consentimento e identidade visual |
